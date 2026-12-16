@@ -1,6 +1,10 @@
-# Xalq banki — Welcome training
+# Xalq banki — Welcome training (video)
 
-- Xalq_banki_Welcome_training_1080p_HQ.mp4 — 1080p, maksimal sifat, LMS uchun (~87 MB)
-- Xalq_banki_Welcome_training_email_720p.mp4 — 720p, pochta uchun (~14 MB)
+Yuklab olish (to'g'ridan-to'g'ri havolalar):
 
-Yuklab olish: faylni oching va "Download raw file" tugmasini bosing.
+- **100 MB gacha, maksimal sifat (1080p, ovoz 256 kbit/s):**
+  https://github.com/ishpersonal12-svg/welcome-training/raw/main/Xalq_banki_Welcome_training_100MB.mp4
+- **50 MB gacha (1080p, ovoz 160 kbit/s):**
+  https://github.com/ishpersonal12-svg/welcome-training/raw/main/Xalq_banki_Welcome_training_50MB.mp4
+
+Davomiyligi: 7:09.
